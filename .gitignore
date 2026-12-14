@@ -1,0 +1,14 @@
+# GoSaaS additions (Oracle's FSCR has no root .gitignore)
+# Sign-in values: shared by the repo owner one person at a time. Never commit.
+fscr-signin-values.txt
+*.env
+.env*
+.fusionaim/
+**/token*.json
+**/*token-cache*
+# Your own work (exports may hold setup data)
+project/*/exports/
+work/
+__pycache__/
+*.pyc
+.DS_Store
